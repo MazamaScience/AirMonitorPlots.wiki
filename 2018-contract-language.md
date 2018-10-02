@@ -1,3 +1,23 @@
+### Task 1:  Add new AQI and Nowcast Combined Plot as separate “report” using existing scripts
+Due by 5/15/18 -- **FINISHED**
+
+This is based on work done and piloted by Lee Tarney in USFS Region 5.  The goal is to add a button the Monitoring Website that will show a plot with multiple monitors that shows a combined aqi and Nowcast barplot.  This plot, an example of which is given in Figure 1, semi-transparent, color-coded barplot bars that extend over the full day showing the monitors AQI value (color coded by this value), along with narrower hourly Nowcast bars (color coded by the Nowcast value).  A key that has both AQI and Nowcast colors and explanations is included.  R code has been developed to create this that will be supplied. 
+
+This subtask is to add a button/link to the Monitoring v4 website near the Generate Report, etc… links currently there.  Clicking the button/link would bring up a new tab that would contain the requested plot based on the last 10 days of data.  The plot that is brought up should have a URL that is independently (not through the Monitoring v4 website) refreshable that would create the same plot but using the most recent data. 
+
+### Task 2:	 Create example of using PWFSL R Package for combined ground observation – satellite – modeling analysis
+Due 6/30/18 -- **FINISHED**
+
+This work is to expand previous training and example scripts to include a combined ground observation (ground monitors) – satellite (MODIS MIYAC Aerosol Optical Depth) – modeling (BlueSky daily output) analysis.  
+
+This work is in support of expanding usage of the Monitoring website and PWFSL R packages through the NASA HAQAST community that is meeting in July 2018.  
+
+The analysis example should be as follows:
+Compare near-surface BlueSky smoke model results with surface PM2.5 monitor observations and MAIAC data
+
+
+***
+
 ### Task 3:  Modify current plotting webservices to create an initial archival plotting webservice
 
 The Monitoring website uses a recent data plotting webservice to create plots based on recent data.  This task creates an additional capability that follows logically from the recent data plotting webservice but that would have the following differences:
