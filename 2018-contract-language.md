@@ -73,10 +73,10 @@ Pseudo-code examples of interaction:
             Register new monitor  (authorization, agency, lat, lon, type of monitor)
 
         Returns:
-	    New monitorID 
+            New monitorID 
+
         New request:
-	    Add data to this monitor
-	    (monitorID, datestamp, data, datestamp, data, datestamp, data, …)
+            Add data to this monitor (monitorID, datestamp, data, datestamp, data, datestamp, data, …)
 
 ### Task 6:  Continue monitoring and maintenance of Monitoring site
 
